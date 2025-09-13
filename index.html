@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess - Two Players</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <div class="header">
+            <h1>Chess</h1>
+            <div class="controls">
+                <button id="resetBtn" type="button" aria-label="Reset game">New Game</button>
+            </div>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+        <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+        <div class="legend">
+            <div><span class="whitePiece">♔</span> White moves first</div>
+            <div><span class="blackPiece">♚</span> Black moves second</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <noscript>This game requires JavaScript enabled.</noscript>
+    
+</body>
+<!--
+  Simple two-player chess:
+  - No castling, no en passant, no 50-move rule, no repetition
+  - Promotion auto-queens
+-->
+</html>
+
+

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Two-Player Chess",
+  "version": "1.0.0",
+  "description": "Simple two-player chess game (no castling/en passant).",
+  "action": {
+    "default_title": "Open Chess",
+    "default_popup": "index.html"
+  }
+}
+
+
